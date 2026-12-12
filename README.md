@@ -7,6 +7,9 @@ version 1.0c uploaded (fixed sprite bug in Pac-Man Compilation), porting to SDK 
 
 version 1.0d uploaded (both controller works in file selector menu)
 
+**LAST NEWS** mvancopp1 made several improvements to Picoleco in last weeks, he did a great work and I suggest everyone to check is new versions here: https://github.com/mvancopp1/PiCOLECO 
+
+
 PiCOLECO is a multicart DIY yourself based on cheap "purple" Raspberry Pi Pico clone.
 It should works for all roms up to 32k, but there's no enough RAM on Pico to handle 128k or larger multirom.
 
